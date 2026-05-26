@@ -1,0 +1,80 @@
+{
+  "$schema": "https://unpkg.com/oh-my-opencode-slim@latest/oh-my-opencode-slim.schema.json",
+  "preset": "ollama-local",
+  "presets": {
+    "ollama-local": {
+      "orchestrator": {
+        "model": "ollama/qwen3-coder:30b",
+        "skills": ["*"],
+        "mcps": ["*", "!context7"]
+      },
+      "oracle": {
+        "model": "ollama/qwen3-coder:30b",
+        "variant": "high",
+        "skills": ["simplify"],
+        "mcps": []
+      },
+      "librarian": {
+        "model": "ollama/qwen3-coder:30b",
+        "variant": "low",
+        "skills": [],
+        "mcps": ["websearch", "context7", "grep_app"]
+      },
+      "explorer": {
+        "model": "ollama/qwen3-coder:30b",
+        "variant": "low",
+        "skills": [],
+        "mcps": []
+      },
+      "designer": {
+        "model": "ollama/qwen3-coder:30b",
+        "variant": "medium",
+        "skills": ["agent-browser"],
+        "mcps": []
+      },
+      "fixer": {
+        "model": "ollama/qwen3-coder:30b",
+        "variant": "low",
+        "skills": [],
+        "mcps": []
+      }
+    },
+    "ollama-qwen35": {
+      "orchestrator": {
+        "model": "ollama/qwen3.5:122b",
+        "skills": ["*"],
+        "mcps": ["*", "!context7"]
+      },
+      "oracle": {
+        "model": "ollama/qwen3.5:122b",
+        "variant": "high",
+        "skills": ["simplify"],
+        "mcps": []
+      },
+      "librarian": {
+        "model": "ollama/qwen3.5:122b",
+        "variant": "low",
+        "skills": [],
+        "mcps": ["websearch", "context7", "grep_app"]
+      },
+      "explorer": {
+        "model": "ollama/qwen3.5:122b",
+        "variant": "low",
+        "skills": [],
+        "mcps": []
+      },
+      "designer": {
+        "model": "ollama/qwen3.5:122b",
+        "variant": "medium",
+        "skills": ["agent-browser"],
+        "mcps": []
+      },
+      "fixer": {
+        "model": "ollama/qwen3.5:122b",
+        "variant": "low",
+        "skills": [],
+        "mcps": []
+      }
+    }
+  }
+}
